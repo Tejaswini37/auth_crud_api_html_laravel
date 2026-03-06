@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h2>Student Dashboard</h2>
+
+<button onclick="logout()">Logout</button>
+
+<h3>Add Student</h3>
+
+<form id="studentForm">
+<input type="text" id="student_name" placeholder="Student Name" required>
+<input type="email" id="student_email" placeholder="Student Email" required>
+<input type="text" id="student_course" placeholder="Course" required>
+
+<button type="submit">Add Student</button>
+</form>
+
+<h3>Students</h3>
+
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Course  </th>
+<th>Actions</th>
+</tr>
+</thead>
+
+<tbody id="studentTable"></tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

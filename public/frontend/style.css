@@ -1,0 +1,91 @@
+body{
+font-family: Arial;
+background:#f4f4f4;
+margin:0;
+display:flex;
+justify-content:center;
+padding:40px;
+}
+
+.container{
+background:white;
+padding:20px;
+width:800px;
+border-radius:8px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    margin-top: 0;
+}
+
+h3{
+margin-top: 30px;
+}
+
+input{
+width:100%;
+padding:10px;
+margin:10px 0 10px 0;
+border: 1px solid #ccc;
+border-radius: 4px;
+}
+
+button{
+padding:8px 16px;
+background:#4CAF50;
+color:white;
+border:none;
+cursor:pointer;
+/* border-radius: 4px; */
+}
+
+table{
+width:100%;
+margin-top:20px;
+border-collapse:collapse;
+}
+
+/* add button */
+
+button[type="submit"]{
+background:#28a745;
+color:white;
+}
+
+/* logout */
+
+button[onclick="logout()"]{
+background:#dc3545;
+color:white;
+margin-bottom:10px;
+}
+
+/* edit button */
+
+button[onclick^="editStudent"]{
+background:#007bff;
+color:white;
+margin-right:5px;
+}
+
+/* delete button */
+
+button[onclick^="deleteStudent"]{
+background:#dc3545;
+color:white;
+}
+
+table {
+border:1px solid #ddd;
+margin-top:20px;
+border-collapse:collapse;
+background:white;
+}
+
+th, td{
+background:#f1f1f1;
+border:1px solid #ddd;
+padding:8px;
+text-align:center;
+}
